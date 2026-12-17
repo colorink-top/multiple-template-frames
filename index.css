@@ -56,3 +56,33 @@ a {
   transform: scale(4);
   transform-origin: bottom;
 }
+
+.preview {
+  .page-container{
+    border: 1px solid;
+    margin: 10px;
+    height: 300px;
+  }
+  .page-container.toc-page-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .page-container.toc-page-container:before{
+    content: 'TOC';
+    color: lightgray;
+    font-size: 3em;
+    font-weight: bolder;
+  }
+  .page-container.content-page-container .content{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+  }
+  .page-container.content-page-container .content:before{
+    content: 'content';
+    color: lightgray;
+    font-size: 3em;
+    font-weight: bolder;
+  }
+}

@@ -18,8 +18,13 @@ const createBlankPage = () => {
   return el;
 };
 
-window.joppInit = async (opts = mockData) => {
+window.joppInit = async (opts) => {
   console.log(opts);
+  let isPreview = false
+  if (!opts) {
+    opts = mockData;
+    isPreview = true
+  }
   const { pdfInfo, documentInfo } = opts;
   const { pages, width, height, margin } = pdfInfo;
   const { title, url, hostname } = documentInfo;
@@ -36,6 +41,9 @@ window.joppInit = async (opts = mockData) => {
   rootEl.style.setProperty("--marginLeft", margin.left + "px");
   rootEl.style.setProperty("--width", width + "px");
   rootEl.style.setProperty("--height", height + "px");
+  if (!isPreview) {
+    rootEl.classList.remove('preview')
+  }
   document.querySelectorAll(".page-container").forEach((el) => el.remove());
 
   const pagesEl = document.createElement("div");
