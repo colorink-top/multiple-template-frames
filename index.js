@@ -44,7 +44,7 @@ window.joppInit = async (opts) => {
   if (!isPreview) {
     rootEl.classList.remove('preview')
   }
-  document.querySelectorAll(".page-container").forEach((el) => el.remove());
+  document.querySelectorAll(".pages-container").forEach((el) => el.remove());
 
   const pagesEl = document.createElement("div");
   pagesEl.classList.add("pages-container");
