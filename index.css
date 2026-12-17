@@ -86,3 +86,23 @@ a {
     font-weight: bolder;
   }
 }
+
+
+@media print{
+  @page{
+    margin: 0;
+    size: var(--width) var(--height);
+  }
+  .preview {
+    .page-container{
+      border: initial;
+      margin: 0;
+      height: var(--height);
+    }
+    .page-container.content-page-container .content:before,
+    .page-container.toc-page-container:before{
+      content: '';
+    }
+  }
+
+}

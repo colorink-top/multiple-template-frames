@@ -12,6 +12,7 @@ window.globalMockData = {
     "pdfInfo": {
         "createdAt": 1797466577967,
         "height": 1124,
+        "width": 798,
         "margin": {
             "bottom": 60,
             "left": 60,
@@ -859,8 +860,7 @@ window.globalMockData = {
                 "section6": "",
                 "type": "content"
             }
-        ],
-        "width": 798
+        ]
     },
     "templateInfo": {
         "createDate": 1797434157438,
