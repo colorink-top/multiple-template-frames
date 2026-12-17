@@ -47,7 +47,7 @@ window.joppInit = async (opts) => {
   document.querySelectorAll(".page-container").forEach((el) => el.remove());
 
   const pagesEl = document.createElement("div");
-  pagesEl.classList.add(".pages-container");
+  pagesEl.classList.add("pages-container");
 
   let contentPageNum = 0;
   let tocPageNum = 0;
